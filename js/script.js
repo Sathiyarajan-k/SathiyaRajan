@@ -346,4 +346,69 @@ function initProfessionalFooter() {
     }
 }
 
-document.addEventListener('DOMContentLoaded', initProfessionalFooter);
+function initMobileNavMenu() {
+    const navbar = document.querySelector('header .navbar');
+    const navLinks = navbar?.querySelector('.nav-links');
+    const actionCapsule = navbar?.querySelector('.action-capsule');
+    if (!navbar || !navLinks || !actionCapsule) return;
+
+    if (!navLinks.querySelector('.nav-mobile-contact-item')) {
+        const contactLi = document.createElement('li');
+        contactLi.className = 'nav-mobile-contact-item';
+        contactLi.innerHTML = `<a href="${withBase('/contact/')}">Contact Me</a>`;
+        navLinks.appendChild(contactLi);
+    }
+
+    let menuBtn = actionCapsule.querySelector('.nav-menu-toggle');
+    if (!menuBtn) {
+        menuBtn = document.createElement('button');
+        menuBtn.type = 'button';
+        menuBtn.className = 'nav-menu-toggle';
+        menuBtn.setAttribute('aria-label', 'Toggle navigation menu');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.innerHTML = '<i class="fas fa-bars" aria-hidden="true"></i>';
+        actionCapsule.appendChild(menuBtn);
+    }
+
+    const setMenuOpen = (open) => {
+        navbar.classList.toggle('is-menu-open', open);
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        const icon = menuBtn.querySelector('i');
+        if (icon) {
+            icon.className = open ? 'fas fa-times' : 'fas fa-bars';
+        }
+    };
+
+    menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setMenuOpen(!navbar.classList.contains('is-menu-open'));
+    });
+
+    navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenuOpen(false));
+    });
+
+    document.addEventListener('click', (e) => {
+        if (navbar.classList.contains('is-menu-open') && !navbar.contains(e.target)) {
+            setMenuOpen(false);
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navbar.classList.contains('is-menu-open')) {
+            setMenuOpen(false);
+            menuBtn.focus();
+        }
+    });
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1024 && navbar.classList.contains('is-menu-open')) {
+            setMenuOpen(false);
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    initProfessionalFooter();
+    initMobileNavMenu();
+});
