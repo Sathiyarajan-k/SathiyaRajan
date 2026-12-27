@@ -1,0 +1,53 @@
+{
+  "_note": "Supply verified statistics here for platforms without a public unauthenticated API (CodeChef, GeeksforGeeks, Code360, or HackerRank fallback). Leave null for fields you do not wish to display.",
+  "platforms": {
+    "codechef": {
+      "username": "sathiya_19",
+      "updatedAt": null,
+      "stats": {
+        "currentRating": null,
+        "highestRating": null,
+        "stars": null,
+        "globalRank": null,
+        "contestsParticipated": null,
+        "problemsSolved": null
+      }
+    },
+    "geeksforgeeks": {
+      "username": "sathiya19",
+      "updatedAt": null,
+      "stats": {
+        "problemsSolved": null,
+        "codingScore": null,
+        "difficultyBreakdown": {
+          "school": null,
+          "basic": null,
+          "easy": null,
+          "medium": null,
+          "hard": null
+        },
+        "instituteRank": null
+      }
+    },
+    "code360": {
+      "username": "Sathiyarajan",
+      "updatedAt": null,
+      "stats": {
+        "problemsSolved": null,
+        "codingScore": null,
+        "streak": null,
+        "exp": null
+      }
+    },
+    "hackerrank": {
+      "username": "sathiya19",
+      "updatedAt": null,
+      "stats": {
+        "badges": [],
+        "certifications": [],
+        "skills": [],
+        "starRatings": []
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "syncIntervalHours": 24,
+  "platforms": {
+    "leetcode": {
+      "name": "LeetCode",
+      "username": "Sathiya_19",
+      "profileUrlTemplate": "https://leetcode.com/u/{username}/",
+      "integration": "api",
+      "enabled": true
+    },
+    "codechef": {
+      "name": "CodeChef",
+      "username": "sathiya_19",
+      "profileUrlTemplate": "https://www.codechef.com/users/{username}",
+      "integration": "unofficial-api",
+      "enabled": true
+    },
+    "codeforces": {
+      "name": "Codeforces",
+      "username": "sathiya_19",
+      "profileUrlTemplate": "https://codeforces.com/profile/{username}",
+      "integration": "api",
+      "enabled": true
+    },
+    "geeksforgeeks": {
+      "name": "GeeksforGeeks",
+      "username": "sathiya19",
+      "profileUrlTemplate": "https://www.geeksforgeeks.org/profile/{username}",
+      "integration": "unofficial-api",
+      "enabled": true
+    },
+    "code360": {
+      "name": "Code360",
+      "username": "Sathiyarajan",
+      "profileUrlTemplate": "https://www.naukri.com/code360/profile/{username}",
+      "integration": "public-api",
+      "enabled": true
+    },
+    "hackerrank": {
+      "name": "HackerRank",
+      "username": "sathiya19",
+      "profileUrlTemplate": "https://www.hackerrank.com/profile/{username}",
+      "integration": "api-with-fallback",
+      "enabled": true
+    },
+    "atcoder": {
+      "name": "AtCoder",
+      "username": "Sathiya_19",
+      "profileUrlTemplate": "https://atcoder.jp/users/{username}",
+      "integration": "unofficial-api",
+      "enabled": true
+    }
+  }
+}

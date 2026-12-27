@@ -1,13 +1,13 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sathiyarajan K - Personal Portfolio</title>
-    <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="stylesheet" href="/css/style.css?v=52">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -15,330 +15,93 @@
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo">Portfolio<span>.</span></div>
-            <i class="fas fa-bars" id="menu-icon"></i>
-            <ul class="nav-links">
-                <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#certificates">Certificates</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <a href="/" class="nav-capsule brand-capsule active">
+                <img src="/images/me2.jpeg" alt="Sathiyarajan K" class="brand-monogram">
+                <span>Sathiyarajan K</span>
+            </a>
+            <ul class="nav-capsule nav-links">
+                <li><a href="/about/">About Me</a></li>
+                <li><a href="/skills/">Skills</a></li>
+                <li><a href="/coding-profile/">Coding Profile</a></li>
+                <li><a href="/projects/">Projects</a></li>
+                <li><a href="/research/">Research</a></li>
+                <li><a href="/experience/">Experience</a></li>
+                <li><a href="/achievements/">Achievements</a></li>
+                <li><a href="/certifications/">Certifications</a></li>
             </ul>
+            <div class="nav-capsule action-capsule">
+                <button type="button" id="nav-search-btn" class="nav-search-btn" aria-label="Quick search" title="Quick search (Ctrl+K)">
+                    <i class="fas fa-search"></i>
+                    <span class="nav-search-kbd">Ctrl K</span>
+                </button>
+                <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="/contact/" class="nav-contact-cta">Contact Me</a>
+            </div>
         </nav>
     </header>
 
     <section id="home" class="home">
+        <div class="home-ambient" aria-hidden="true">
+            <div class="ambient-left"></div>
+            <div class="ambient-right"></div>
+            <span class="ambient-particle p1"></span>
+            <span class="ambient-particle p2"></span>
+            <span class="ambient-particle p3"></span>
+            <span class="ambient-particle p4"></span>
+            <span class="ambient-particle p5"></span>
+            <span class="ambient-particle p6"></span>
+        </div>
         <div class="container home-wrapper">
             <div class="home-content">
-                <h3>Hello, It's Me</h3>
+                <h3>Hello, I'm</h3>
                 <h1>Sathiyarajan K</h1>
-                <h3>And I'm an <span class="typing-text"></span></h3>
-                <p>IT Student & Web Developer passionate about creating interactive applications and solving complex
-                    problems with code.</p>
+                <div class="hero-role-rotator" aria-live="polite">
+                    <span class="role-accent-bar" aria-hidden="true"></span>
+                    <div class="role-track">
+                        <span class="hero-role is-active">
+                            Aspiring <span class="role-grad-teal">Software Engineer</span>
+                        </span>
+                        <span class="hero-role">
+                            Competitive <span class="role-grad-purple">Programmer</span>
+                        </span>
+                    </div>
+                </div>
+                <p>Passionate about solving complex problems, building impactful software, and transforming ideas into
+                    practical solutions through code.</p>
                 <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/sathiyarajan-k/" target="_blank" title="LinkedIn"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a href="https://www.geeksforgeeks.org/profile/sathiya19?tab=activity" target="_blank" title="GeeksforGeeks"><i
-                            class="fas fa-code"></i></a>
-                    <a href="https://leetcode.com/u/Sathiya_19/" target="_blank" title="LeetCode"><i class="fas fa-brain"></i></a>
-                    <a href="https://www.codechef.com/users/sathiya_19" target="_blank" title="CodeChef"><i
-                            class="fas fa-terminal"></i></a>
-                    <a href="https://github.com/Sathiyarajan-k" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/sathiya_.19_/" target="_blank" title="Instagram"><i
-                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/sathiyarajan-k/" target="_blank" rel="noopener noreferrer"
+                        title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Sathiyarajan-k" target="_blank" rel="noopener noreferrer"
+                        title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:sathiyaraj1845@gmail.com" title="Gmail"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.instagram.com/sathiya_.19_/" target="_blank" rel="noopener noreferrer"
+                        title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="hero-resume-actions">
+                    <a href="/docs/Sathiyarajan_K_Resume.pdf" target="_blank" rel="noopener noreferrer" class="hero-resume-btn is-primary">
+                        <i class="far fa-file-alt" aria-hidden="true"></i>
+                        <span>View Resume</span>
+                    </a>
+                    <a href="/docs/Sathiyarajan_K_Resume.pdf" download="Sathiyarajan_K_Resume.pdf" class="hero-resume-btn is-secondary">
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                        <span>Download PDF</span>
+                    </a>
                 </div>
             </div>
             <div class="home-img">
                 <div class="glow-circle"></div>
-                <img src="images/me2.jpeg" alt="Profile">
+                <img src="/images/me2.jpeg" alt="Profile">
             </div>
         </div>
     </section>
-
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="heading">About <span>Me</span></h2>
-            <div class="about-container">
-                <div class="about-content">
-                    <h3>Get to know me!</h3>
-                    <p>Hello! I am a dedicated B.Tech student in **Information Technology** at Karpagam College of
-                        Engineering. My fascination with technology began with a curiosity about how the digital world
-                        works, which evolved into a professional pursuit of building robust and innovative software
-                        solutions.</p>
-                    <p>As an IT enthusiast, I focus on understanding the intersection of hardware, software, and human
-                        interaction. I am passionate about exploring emerging technologies, from sophisticated backend
-                        architectures to seamless user experiences. My goal is to leverage my technical skills to solve
-                        real-world problems and contribute to the ever-evolving tech landscape.</p>
-                    <p>I thrive in environments that challenge my problem-solving abilities and allow me to learn
-                        continuously. Whether it's mastering a new programming language or diving into the complexities
-                        of data systems, I am always ready to push my boundaries and deliver excellence in every project
-                        I undertake.</p>
-                </div>
-
-                <div class="education-content">
-                    <div class="education">
-                        <h4><i class="fas fa-graduation-cap"></i> My Education</h4>
-                        <div class="roadmap">
-                            <div class="roadmap-item">
-                                <div class="roadmap-dot"></div>
-                                <div class="roadmap-content">
-                                    <h3>B.Tech Information Technology <span>(Current)</span></h3>
-                                    <p>Karpagam College of Engineering (KCE)</p>
-                                    <p>Located in Coimbatore, Tamil Nadu</p>
-                                    <span class="roadmap-date">2025 - 2029</span>
-                                </div>
-                            </div>
-
-                            <div class="roadmap-item">
-                                <div class="roadmap-dot"></div>
-                                <div class="roadmap-content">
-                                    <h3>Higher Secondary (HSC)</h3>
-                                    <p>Rice City Matriculation Higher Secondary School</p>
-                                    <p>Located in Aduthurai, Thanjavur</p>
-                                    <span class="roadmap-date">Completed 2025</span>
-                                </div>
-                            </div>
-
-                            <div class="roadmap-item">
-                                <div class="roadmap-dot"></div>
-                                <div class="roadmap-content">
-                                    <h3>Secondary Schooling (SSLC)</h3>
-                                    <p>Rice City Matriculation Higher Secondary School</p>
-                                    <p>Located in Aduthurai, Thanjavur</p>
-                                    <span class="roadmap-date">Completed 2023</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="certificates" class="certificates">
-        <div class="container">
-            <h2 class="heading">My <span>Certificates</span></h2>
-            <div class="cert-grid">
-                <div class="cert-card">
-                    <div class="cert-cover-text">
-                        <p>A comprehensive training program focusing on foundational to advanced concepts of C programming, covering memory management, pointers, and data structures.</p>
-                    </div>
-                    <div class="cert-info">
-                        <h4>Completion of C Training</h4>
-                        <div class="cert-links">
-                            <a href="docs/Completion of C Training.pdf" target="_blank" class="btn btn-small">View</a>
-                            <a href="docs/Completion of C Training.pdf" class="btn btn-small btn-outline" download>Download</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-cover-text">
-                        <p>An in-depth course on acquiring and preprocessing data from diverse sources, utilizing modern data gathering techniques and tools for analytical workflows.</p>
-                    </div>
-                    <div class="cert-info">
-                        <h4>Acquiring Data Course</h4>
-                        <div class="cert-links">
-                            <a href="docs/Completion of Aquiring Data.pdf" target="_blank" class="btn btn-small">View</a>
-                            <a href="docs/Completion of Aquiring Data.pdf" class="btn btn-small btn-outline" download>Download</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-cover-text">
-                        <p>A fundamental training program on HTML5 structure, semantic markup, and the essential building blocks for creating modern web pages.</p>
-                    </div>
-                    <div class="cert-info">
-                        <h4>Completion of HTML Training</h4>
-                        <div class="cert-links">
-                            <a href="docs/Completion of HTML Training.pdf" target="_blank" class="btn btn-small">View</a>
-                            <a href="docs/Completion of HTML Training.pdf" class="btn btn-small btn-outline" download>Download</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="heading">Latest <span>Projects</span></h2>
-            <div class="project-grid">
-                <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=800&auto=format&fit=crop"
-                        alt="Elite Event Management">
-                    <div class="project-info">
-                        <h4>Elite Event Management</h4>
-                        <p class="project-desc">An intuitive website crafted for a grand event booking system, streamlining the reservation, management, and tracking of large-scale celebrations and corporate events.</p>
-                        <div style="margin-bottom: 15px;">
-                            <span class="project-status"><i class="fas fa-spinner fa-spin"
-                                    style="margin-right: 5px;"></i> Ongoing Project</span>
-                        </div>
-                        <a href="javascript:void(0);" class="btn btn-small">View Project</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="resume" class="resume">
-        <div class="container">
-            <h2 class="heading">My <span>Resume</span></h2>
-            <div class="resume-container">
-                <div class="resume-left">
-                    <h3 class="resume-title">Skills & Expertise</h3>
-                    <div class="skills-box">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>HTML5</span>
-                                <span>70%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 70%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>CSS3</span>
-                                <span>60%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 60%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>JavaScript</span>
-                                <span>50%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 50%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>Python</span>
-                                <span>60%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 60%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>C</span>
-                                <span>75%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 75%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span>C++</span>
-                                <span>70%</span>
-                            </div>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 70%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="resume-right">
-                    <h3 class="resume-title">Resume File</h3>
-                    <div class="resume-preview">
-                        <i class="fas fa-file-pdf resume-icon"></i>
-                        <h3>Sathiyarajan_Resume</h3>
-                        <div class="resume-btn-group">
-                            <a href="docs/sathiya-resume.pdf" class="btn" target="_blank">View PDF</a>
-                            <a href="docs/sathiya-resume.pdf" class="btn" download>Download PDF</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="heading">Contact <span>Me</span></h2>
-
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="details">
-                            <h3>Phone</h3>
-                            <p><a href="tel:+917604927107" class="contact-link">+91 76049 27107</a></p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="details">
-                            <h3>Email</h3>
-                            <p><a href="mailto:sathiyaraj1845@gmail.com" class="contact-link">sathiyaraj1845@gmail.com</a></p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="icon">
-                            <i class="fas fa-location-dot"></i>
-                        </div>
-                        <div class="details">
-                            <h3>Location</h3>
-                            <p><a href="https://www.google.com/maps/search/Thanjavur,+India" target="_blank"
-                                    class="contact-link">Thanjavur, India</a></p>
-                        </div>
-                    </div>
-
-                    <div class="social-icons-contact">
-                        <a href="https://www.linkedin.com/in/sathiyarajan-k/" target="_blank" title="LinkedIn"><i
-                                class="fab fa-linkedin-in"></i></a>
-                        <a href="https://www.geeksforgeeks.org/profile/sathiya19?tab=activity/" target="_blank" title="GeeksforGeeks"><i
-                                class="fas fa-code"></i></a>
-                        <a href="https://leetcode.com/u/Sathiya_19/" target="_blank" title="LeetCode"><i class="fas fa-brain"></i></a>
-                        <a href="https://www.codechef.com/users/sathiya_19" target="_blank" title="CodeChef"><i
-                                class="fas fa-terminal"></i></a>
-                        <a href="https://github.com/Sathiyarajan-k" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.instagram.com/sathiya_.19_/" title="Instagram"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-
-                <form action="https://formspree.io/f/xaqlzonr" method="POST" class="contact-form">
-                    <div class="input-box">
-                        <input type="text" name="name" placeholder="Full Name" required>
-                        <input type="tel" name="phone" placeholder="Mobile Number" required>
-                    </div>
-                    <div class="input-box">
-                        <input type="email" name="email" placeholder="Email Address" required>
-                    </div>
-                    <textarea name="message" placeholder="Your Message" required></textarea>
-                    <div class="btn-box">
-                        <button type="submit" class="btn">Send Message</button>
-                    </div>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <div id="certModal" class="modal">
-        <span class="close" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modalImg">
-    </div>
 
     <footer class="footer">
         <p>&copy; 2026 <span>Sathiyarajan K</span>. All Rights Reserved.</p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="/js/script.js?v=17"></script>
 </body>
 
 </html>

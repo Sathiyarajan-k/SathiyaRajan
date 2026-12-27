@@ -1,0 +1,48 @@
+name: Sync Coding Profiles
+
+on:
+  schedule:
+    # Run once every 24 hours at 00:00 UTC
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Coding Profiles Sync
+        env:
+          HANDLE_LEETCODE: ${{ vars.HANDLE_LEETCODE }}
+          HANDLE_CODECHEF: ${{ vars.HANDLE_CODECHEF }}
+          HANDLE_CODEFORCES: ${{ vars.HANDLE_CODEFORCES }}
+          HANDLE_GEEKSFORGEEKS: ${{ vars.HANDLE_GEEKSFORGEEKS }}
+          HANDLE_CODE360: ${{ vars.HANDLE_CODE360 }}
+          HANDLE_HACKERRANK: ${{ vars.HANDLE_HACKERRANK }}
+          HANDLE_ATCODER: ${{ vars.HANDLE_ATCODER }}
+          CODECHEF_API_URL: ${{ secrets.CODECHEF_API_URL }}
+          GFG_API_URL: ${{ secrets.GFG_API_URL }}
+          CODE360_API_URL: ${{ secrets.CODE360_API_URL }}
+        run: node scripts/coding-sync/sync.mjs
+
+      - name: Commit updated coding profile snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/coding-profiles.json data/coding-profiles.history.json
+          if git diff --cached --quiet; then
+            echo "No coding profile changes to commit."
+          else
+            git commit -m "chore(sync): update coding profiles snapshot"
+            git push
+          fi
