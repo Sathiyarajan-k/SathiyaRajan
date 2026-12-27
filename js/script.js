@@ -1,3 +1,20 @@
+const BASE_PATH = (() => {
+    const scripts = document.querySelectorAll('script[src*="js/"]');
+    for (const s of scripts) {
+        const src = s.getAttribute('src') || '';
+        const idx = new URL(src, window.location.href).pathname.indexOf('/js/');
+        if (idx !== -1) return new URL(src, window.location.href).pathname.slice(0, idx + 1);
+    }
+    return '/';
+})();
+
+const withBase = (p) => {
+    if (!p || /^([a-z]+:)?\/\//i.test(p) || p.startsWith('mailto:') || p.startsWith('tel:') || p.startsWith('#')) {
+        return p;
+    }
+    return BASE_PATH + p.replace(/^\/+/, '');
+};
+
 // Hero Role Rotator (Fade + Vertical Slide)
 const heroRoles = document.querySelectorAll('.hero-role');
 if (heroRoles.length > 1) {
@@ -67,7 +84,20 @@ if (themeToggle) {
 const navList = document.querySelector('.nav-links');
 const navItems = document.querySelectorAll('.nav-links a');
 const brandCapsule = document.querySelector('.brand-capsule');
-const normalizePath = (p) => (p || '').replace(/index\.html$/, '').replace(/\/+$/, '') || '/';
+const normalizePath = (p) => {
+    let clean = p || '';
+    try {
+        if (/^https?:/i.test(clean) || clean.startsWith('.')) {
+            clean = new URL(clean, window.location.href).pathname;
+        }
+    } catch {
+        // Keep raw string
+    }
+    if (BASE_PATH !== '/' && clean.startsWith(BASE_PATH)) {
+        clean = '/' + clean.slice(BASE_PATH.length);
+    }
+    return clean.replace(/index\.html$/, '').replace(/\/+$/, '') || '/';
+};
 
 let navIndicator = null;
 if (navList) {
@@ -129,16 +159,16 @@ updateActiveNav();
 // Quick Search Shortcut Modal (Ctrl+K / Cmd+K)
 const searchBtn = document.getElementById('nav-search-btn');
 const searchPages = [
-    { label: 'Home', path: '/', hint: '/' },
-    { label: 'About Me', path: '/about/', hint: '/about' },
-    { label: 'Skills', path: '/skills/', hint: '/skills' },
-    { label: 'Coding Profile', path: '/coding-profile/', hint: '/coding-profile' },
-    { label: 'Projects', path: '/projects/', hint: '/projects' },
-    { label: 'Research', path: '/research/', hint: '/research' },
-    { label: 'Experience', path: '/experience/', hint: '/experience' },
-    { label: 'Achievements', path: '/achievements/', hint: '/achievements' },
-    { label: 'Certifications', path: '/certifications/', hint: '/certifications' },
-    { label: 'Contact Me', path: '/contact/', hint: '/contact' }
+    { label: 'Home', path: withBase('/'), hint: '/' },
+    { label: 'About Me', path: withBase('/about/'), hint: '/about' },
+    { label: 'Skills', path: withBase('/skills/'), hint: '/skills' },
+    { label: 'Coding Profile', path: withBase('/coding-profile/'), hint: '/coding-profile' },
+    { label: 'Projects', path: withBase('/projects/'), hint: '/projects' },
+    { label: 'Research', path: withBase('/research/'), hint: '/research' },
+    { label: 'Experience', path: withBase('/experience/'), hint: '/experience' },
+    { label: 'Achievements', path: withBase('/achievements/'), hint: '/achievements' },
+    { label: 'Certifications', path: withBase('/certifications/'), hint: '/certifications' },
+    { label: 'Contact Me', path: withBase('/contact/'), hint: '/contact' }
 ];
 
 const searchModal = document.createElement('div');
@@ -233,7 +263,7 @@ function initProfessionalFooter() {
     if (!footer) return;
 
     const currentYear = new Date().getFullYear();
-    const resumeUrl = '/docs/Sathiyarajan_K_Resume.pdf';
+    const resumeUrl = withBase('/docs/Sathiyarajan_K_Resume.pdf');
 
     footer.innerHTML = `
         <div class="footer-container">
@@ -251,21 +281,21 @@ function initProfessionalFooter() {
                 <div class="footer-col">
                     <h4 class="footer-col-title">Navigation</h4>
                     <ul class="footer-links-list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="/about/">About Me</a></li>
-                        <li><a href="/skills/">Skills</a></li>
-                        <li><a href="/coding-profile/">Coding Profile</a></li>
-                        <li><a href="/projects/">Projects</a></li>
-                        <li><a href="/research/">Research</a></li>
+                        <li><a href="${withBase('/')}">Home</a></li>
+                        <li><a href="${withBase('/about/')}">About Me</a></li>
+                        <li><a href="${withBase('/skills/')}">Skills</a></li>
+                        <li><a href="${withBase('/coding-profile/')}">Coding Profile</a></li>
+                        <li><a href="${withBase('/projects/')}">Projects</a></li>
+                        <li><a href="${withBase('/research/')}">Research</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
                     <h4 class="footer-col-title">Explore</h4>
                     <ul class="footer-links-list">
-                        <li><a href="/experience/">Experience</a></li>
-                        <li><a href="/achievements/">Achievements</a></li>
-                        <li><a href="/certifications/">Certifications</a></li>
+                        <li><a href="${withBase('/experience/')}">Experience</a></li>
+                        <li><a href="${withBase('/achievements/')}">Achievements</a></li>
+                        <li><a href="${withBase('/certifications/')}">Certifications</a></li>
                         <li><a href="${resumeUrl}" target="_blank" rel="noopener noreferrer">View Resume</a></li>
                         <li><a href="${resumeUrl}" download="Sathiyarajan_K_Resume.pdf">Download Resume</a></li>
                     </ul>

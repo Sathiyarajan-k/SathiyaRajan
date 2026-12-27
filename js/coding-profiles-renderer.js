@@ -1,6 +1,15 @@
 // Interactive Coding Profiles Analytics Dashboard Renderer
 (function () {
-    const DATA_URL = '/data/coding-profiles.json';
+    const BASE_PATH = (() => {
+        const scripts = document.querySelectorAll('script[src*="js/"]');
+        for (const s of scripts) {
+            const src = s.getAttribute('src') || '';
+            const idx = new URL(src, window.location.href).pathname.indexOf('/js/');
+            if (idx !== -1) return new URL(src, window.location.href).pathname.slice(0, idx + 1);
+        }
+        return '/';
+    })();
+    const DATA_URL = `${BASE_PATH}data/coding-profiles.json`;
     const CONTEST_ELIGIBLE_IDS = new Set(['leetcode', 'codechef', 'codeforces', 'code360', 'atcoder']);
     const HEATMAP_PLATFORM_IDS = ['leetcode', 'codechef', 'codeforces', 'geeksforgeeks', 'code360'];
     const PS_ELIGIBLE_IDS = ['leetcode', 'geeksforgeeks', 'code360'];

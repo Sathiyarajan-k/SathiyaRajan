@@ -1,5 +1,14 @@
 // Certifications Provider Collection Gallery & Preview Modals
 (function () {
+    const BASE_PATH = (() => {
+        const scripts = document.querySelectorAll('script[src*="js/"]');
+        for (const s of scripts) {
+            const src = s.getAttribute('src') || '';
+            const idx = new URL(src, window.location.href).pathname.indexOf('/js/');
+            if (idx !== -1) return new URL(src, window.location.href).pathname.slice(0, idx + 1);
+        }
+        return '/';
+    })();
     const collections = window.PORTFOLIO_CERT_COLLECTIONS || [];
     const categories = window.PORTFOLIO_CERT_CATEGORIES || [];
 
@@ -13,7 +22,8 @@
     }
 
     function encodePath(url) {
-        return encodeURI(url);
+        if (!url || /^([a-z]+:)?\/\//i.test(url)) return encodeURI(url || '');
+        return encodeURI(BASE_PATH + url.replace(/^\/+/, ''));
     }
 
     function renderCollectionCard(col) {

@@ -1,5 +1,16 @@
 // Reusable Technical Case-Study Project Detail Renderer
 (function () {
+    const BASE_PATH = (() => {
+        const scripts = document.querySelectorAll('script[src*="js/"]');
+        for (const s of scripts) {
+            const src = s.getAttribute('src') || '';
+            const idx = new URL(src, window.location.href).pathname.indexOf('/js/');
+            if (idx !== -1) return new URL(src, window.location.href).pathname.slice(0, idx + 1);
+        }
+        return '/';
+    })();
+    const withBase = (p) => (!p || /^([a-z]+:)?\/\//i.test(p)) ? p : BASE_PATH + p.replace(/^\/+/, '');
+
     const root = document.getElementById('project-detail-root');
     if (!root || !window.PORTFOLIO_PROJECTS) return;
 
@@ -9,7 +20,7 @@
     if (!project) {
         root.innerHTML = `
             <div class="container case-study-container">
-                <a href="/projects/" class="back-projects-link">
+                <a href="${withBase('/projects/')}" class="back-projects-link">
                     <i class="fas fa-arrow-left"></i>
                     <span>Back to Projects</span>
                 </a>
@@ -185,11 +196,11 @@
 
     const bannerHtml = project.visualTheme && window.renderProjectVisual
         ? window.renderProjectVisual(project)
-        : (project.previewImage ? `<img src="${project.previewImage}" alt="${project.previewAlt || project.title}" class="${project.previewContain ? 'project-logo-img' : ''}">` : '');
+        : (project.previewImage ? `<img src="${withBase(project.previewImage)}" alt="${project.previewAlt || project.title}" class="${project.previewContain ? 'project-logo-img' : ''}">` : '');
 
     root.innerHTML = `
         <div class="container case-study-container">
-            <a href="/projects/" class="back-projects-link">
+            <a href="${withBase('/projects/')}" class="back-projects-link">
                 <i class="fas fa-arrow-left"></i>
                 <span>Back to Projects</span>
             </a>

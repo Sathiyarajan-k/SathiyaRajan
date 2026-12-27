@@ -1,5 +1,15 @@
 // Configurable Profile Hub data & renderer for /contact/
 (function () {
+    const BASE_PATH = (() => {
+        const scripts = document.querySelectorAll('script[src*="js/"]');
+        for (const s of scripts) {
+            const src = s.getAttribute('src') || '';
+            const idx = new URL(src, window.location.href).pathname.indexOf('/js/');
+            if (idx !== -1) return new URL(src, window.location.href).pathname.slice(0, idx + 1);
+        }
+        return '/';
+    })();
+
     const PROFILE_GROUPS = [
         {
             id: 'professional',
@@ -18,7 +28,7 @@
                 },
                 {
                     name: 'Personal Portfolio',
-                    url: '/',
+                    url: BASE_PATH,
                     iconHtml: '<i class="fas fa-globe" aria-hidden="true"></i>'
                 },
                 {
