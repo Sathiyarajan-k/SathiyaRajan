@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T17:06:59.878Z",
-  "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-  "nextScheduledSync": "2026-12-26T17:06:59.878Z",
+  "generatedAt": "2026-12-28T04:29:19.230Z",
+  "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+  "nextScheduledSync": "2026-12-29T04:29:19.230Z",
   "syncIntervalHours": 24,
   "overallStatus": "healthy",
   "summary": {
@@ -24,8 +24,8 @@
       "profileUrl": "https://leetcode.com/u/Sathiya_19/",
       "syncStatus": "synced",
       "dataSource": "api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "problemsSolved": 283,
         "easySolved": 162,
@@ -33,7 +33,7 @@
         "hardSolved": 24,
         "contestRating": 1629,
         "globalRanking": 185832,
-        "profileRanking": 578064,
+        "profileRanking": 578590,
         "contestsParticipated": 40,
         "topPercentage": 21,
         "streak": 104,
@@ -459,8 +459,8 @@
       "profileUrl": "https://www.codechef.com/users/sathiya_19",
       "syncStatus": "synced",
       "dataSource": "unofficial-api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "currentRating": 1327,
         "highestRating": 1481,
@@ -471,7 +471,236 @@
         "problemsSolved": 1186,
         "totalActiveDays": 186
       },
-      "ratingHistory": [],
+      "ratingHistory": [
+        {
+          "date": "2026-02-11",
+          "rating": 992,
+          "contestName": "Starters 225 (Rated)",
+          "rank": 16479
+        },
+        {
+          "date": "2026-02-18",
+          "rating": 1040,
+          "contestName": "Starters 226",
+          "rank": 19254
+        },
+        {
+          "date": "2026-02-25",
+          "rating": 1059,
+          "contestName": "Starters 227 (Rated)",
+          "rank": 21550
+        },
+        {
+          "date": "2026-03-04",
+          "rating": 1101,
+          "contestName": "Starters 228 (Rated)",
+          "rank": 14150
+        },
+        {
+          "date": "2026-03-11",
+          "rating": 1087,
+          "contestName": "Starters 229 (Rated)",
+          "rank": 26143
+        },
+        {
+          "date": "2026-03-18",
+          "rating": 1134,
+          "contestName": "Starters 230 (Rated)",
+          "rank": 8026
+        },
+        {
+          "date": "2026-03-25",
+          "rating": 1163,
+          "contestName": "Starters 231 (Rated)",
+          "rank": 11797
+        },
+        {
+          "date": "2026-04-01",
+          "rating": 1141,
+          "contestName": "Starters 232 (Rated)",
+          "rank": 21173
+        },
+        {
+          "date": "2026-04-08",
+          "rating": 1160,
+          "contestName": "Starters 233 (Rated)",
+          "rank": 11189
+        },
+        {
+          "date": "2026-04-15",
+          "rating": 1184,
+          "contestName": "Starters 234 (Rated)",
+          "rank": 6611
+        },
+        {
+          "date": "2026-04-22",
+          "rating": 1163,
+          "contestName": "Starters 235 (Rated)",
+          "rank": 11758
+        },
+        {
+          "date": "2026-04-29",
+          "rating": 1173,
+          "contestName": "Starters 236 (Rated)",
+          "rank": 5166
+        },
+        {
+          "date": "2026-05-06",
+          "rating": 1175,
+          "contestName": "Starters 237 (Rated)",
+          "rank": 5342
+        },
+        {
+          "date": "2026-05-13",
+          "rating": 1193,
+          "contestName": "Starters 238 (Rated)",
+          "rank": 4170
+        },
+        {
+          "date": "2026-05-20",
+          "rating": 1205,
+          "contestName": "Starters 239 (Rated)",
+          "rank": 4943
+        },
+        {
+          "date": "2026-05-27",
+          "rating": 1240,
+          "contestName": "Starters 240 (Rated)",
+          "rank": 1193
+        },
+        {
+          "date": "2026-06-03",
+          "rating": 1268,
+          "contestName": "Starters 241 (Rated)",
+          "rank": 2612
+        },
+        {
+          "date": "2026-06-10",
+          "rating": 1310,
+          "contestName": "Starters 242 (Rated)",
+          "rank": 1150
+        },
+        {
+          "date": "2026-06-17",
+          "rating": 1348,
+          "contestName": "Starters 243 (Rated)",
+          "rank": 1561
+        },
+        {
+          "date": "2026-06-24",
+          "rating": 1398,
+          "contestName": "Starters 244 (Rated)",
+          "rank": 472
+        },
+        {
+          "date": "2026-07-01",
+          "rating": 1443,
+          "contestName": "Starters 245 (Rated)",
+          "rank": 981
+        },
+        {
+          "date": "2026-07-08",
+          "rating": 1453,
+          "contestName": "Starters 246 (Rated)",
+          "rank": 1645
+        },
+        {
+          "date": "2026-07-15",
+          "rating": 1481,
+          "contestName": "Starters 247 (Rated)",
+          "rank": 968
+        },
+        {
+          "date": "2026-07-29",
+          "rating": 1445,
+          "contestName": "Starters 249 (Rated)",
+          "rank": 3029
+        },
+        {
+          "date": "2026-08-05",
+          "rating": 1414,
+          "contestName": "Starters 250",
+          "rank": 3318
+        },
+        {
+          "date": "2026-08-12",
+          "rating": 1416,
+          "contestName": "Starters 251 (Rated)",
+          "rank": 2405
+        },
+        {
+          "date": "2026-08-19",
+          "rating": 1404,
+          "contestName": "Starters 252 (Rated)",
+          "rank": 2864
+        },
+        {
+          "date": "2026-08-26",
+          "rating": 1420,
+          "contestName": "Starters 253 (Rated)",
+          "rank": 1670
+        },
+        {
+          "date": "2026-09-02",
+          "rating": 1425,
+          "contestName": "Starters 254 (Rated)",
+          "rank": 2097
+        },
+        {
+          "date": "2026-09-09",
+          "rating": 1399,
+          "contestName": "Starters 255",
+          "rank": 3187
+        },
+        {
+          "date": "2026-09-16",
+          "rating": 1412,
+          "contestName": "Starters 256",
+          "rank": 3926
+        },
+        {
+          "date": "2026-09-23",
+          "rating": 1386,
+          "contestName": "Starters 257 (Rated)",
+          "rank": 2811
+        },
+        {
+          "date": "2026-10-07",
+          "rating": 1345,
+          "contestName": "Starters 259 (Rated)",
+          "rank": 22482
+        },
+        {
+          "date": "2026-10-21",
+          "rating": 1345,
+          "contestName": "Starters 261 (Rated)",
+          "rank": 5913
+        },
+        {
+          "date": "2026-12-02",
+          "rating": 1332,
+          "contestName": "Starters 267(Rated)",
+          "rank": 4689
+        },
+        {
+          "date": "2026-12-09",
+          "rating": 1345,
+          "contestName": "Starters 268(Rated)",
+          "rank": 3475
+        },
+        {
+          "date": "2026-12-16",
+          "rating": 1343,
+          "contestName": "Starters 269(Rated)",
+          "rank": 4877
+        },
+        {
+          "date": "2026-12-23",
+          "rating": 1327,
+          "contestName": "Starters 270(Rated)",
+          "rank": 7658
+        }
+      ],
       "activityByDate": {
         "2026-02-10": 7,
         "2026-02-11": 9,
@@ -653,8 +882,8 @@
       "profileUrl": "https://codeforces.com/profile/sathiya_19",
       "syncStatus": "synced",
       "dataSource": "api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "currentRating": 1017,
         "maxRating": 1163,
@@ -829,8 +1058,8 @@
       "profileUrl": "https://www.geeksforgeeks.org/profile/sathiya19",
       "syncStatus": "synced",
       "dataSource": "unofficial-api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "problemsSolved": 340,
         "totalActiveDays": 143,
@@ -839,13 +1068,7 @@
         "codingScore": null,
         "instituteRank": null,
         "institution": "Karpagam College of Engineering, Coimbatore (KCE)",
-        "difficultyBreakdown": {
-          "school": 0,
-          "basic": 63,
-          "easy": 112,
-          "medium": 148,
-          "hard": 17
-        }
+        "difficultyBreakdown": null
       },
       "ratingHistory": [],
       "activityByDate": {
@@ -1003,8 +1226,8 @@
       "profileUrl": "https://www.naukri.com/code360/profile/Sathiyarajan",
       "syncStatus": "synced",
       "dataSource": "public-api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "problemsSolved": 203,
         "easySolved": 144,
@@ -1187,8 +1410,8 @@
       "profileUrl": "https://www.hackerrank.com/profile/sathiya19",
       "syncStatus": "synced",
       "dataSource": "api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "badges": [
           {
@@ -1222,13 +1445,13 @@
       "profileUrl": "https://atcoder.jp/users/Sathiya_19",
       "syncStatus": "synced",
       "dataSource": "unofficial-api",
-      "lastSuccessfulSync": "2026-12-25T17:06:59.878Z",
-      "lastAttempt": "2026-12-25T17:06:59.878Z",
+      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-28T04:29:19.230Z",
       "stats": {
         "currentRating": null,
         "highestRating": null,
         "bestPerformance": null,
-        "currentRank": 78630,
+        "currentRank": 78731,
         "contestsParticipated": 0,
         "totalContests": 0,
         "problemsSolved": 81
@@ -1493,6 +1716,43 @@
     {
       "date": "2026-12-25",
       "timestamp": "2026-12-25T17:06:59.878Z",
+      "platformReportedSolved": 2234,
+      "totalContests": 116,
+      "highestContestRating": 1693,
+      "byPlatform": {
+        "leetcode": {
+          "problemsSolved": 283,
+          "rating": 1629
+        },
+        "codechef": {
+          "problemsSolved": 1186,
+          "rating": 1327
+        },
+        "codeforces": {
+          "problemsSolved": 113,
+          "rating": 1017
+        },
+        "geeksforgeeks": {
+          "problemsSolved": 340,
+          "rating": null
+        },
+        "code360": {
+          "problemsSolved": 203,
+          "rating": 1638
+        },
+        "hackerrank": {
+          "problemsSolved": 28,
+          "rating": null
+        },
+        "atcoder": {
+          "problemsSolved": 81,
+          "rating": null
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T04:29:19.230Z",
       "platformReportedSolved": 2234,
       "totalContests": 116,
       "highestContestRating": 1693,
