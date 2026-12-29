@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T04:29:19.230Z",
-  "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-  "nextScheduledSync": "2026-12-29T04:29:19.230Z",
+  "generatedAt": "2026-12-29T05:43:26.898Z",
+  "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+  "nextScheduledSync": "2026-12-30T05:43:26.898Z",
   "syncIntervalHours": 24,
-  "overallStatus": "healthy",
+  "overallStatus": "partial",
   "summary": {
     "platformReportedSolved": 2234,
     "totalContests": 116,
@@ -24,8 +24,8 @@
       "profileUrl": "https://leetcode.com/u/Sathiya_19/",
       "syncStatus": "synced",
       "dataSource": "api",
-      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "problemsSolved": 283,
         "easySolved": 162,
@@ -33,7 +33,7 @@
         "hardSolved": 24,
         "contestRating": 1629,
         "globalRanking": 185832,
-        "profileRanking": 578590,
+        "profileRanking": 578846,
         "contestsParticipated": 40,
         "topPercentage": 21,
         "streak": 104,
@@ -459,8 +459,8 @@
       "profileUrl": "https://www.codechef.com/users/sathiya_19",
       "syncStatus": "synced",
       "dataSource": "unofficial-api",
-      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "currentRating": 1327,
         "highestRating": 1481,
@@ -882,8 +882,8 @@
       "profileUrl": "https://codeforces.com/profile/sathiya_19",
       "syncStatus": "synced",
       "dataSource": "api",
-      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "currentRating": 1017,
         "maxRating": 1163,
@@ -1058,8 +1058,8 @@
       "profileUrl": "https://www.geeksforgeeks.org/profile/sathiya19",
       "syncStatus": "synced",
       "dataSource": "unofficial-api",
-      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "problemsSolved": 340,
         "totalActiveDays": 143,
@@ -1068,7 +1068,13 @@
         "codingScore": null,
         "instituteRank": null,
         "institution": "Karpagam College of Engineering, Coimbatore (KCE)",
-        "difficultyBreakdown": null
+        "difficultyBreakdown": {
+          "school": 0,
+          "basic": 63,
+          "easy": 112,
+          "medium": 148,
+          "hard": 17
+        }
       },
       "ratingHistory": [],
       "activityByDate": {
@@ -1224,10 +1230,10 @@
       "name": "Code360",
       "username": "Sathiyarajan",
       "profileUrl": "https://www.naukri.com/code360/profile/Sathiyarajan",
-      "syncStatus": "synced",
+      "syncStatus": "stale",
       "dataSource": "public-api",
       "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "problemsSolved": 203,
         "easySolved": 144,
@@ -1401,7 +1407,7 @@
         "2026-08-15": 1
       },
       "note": "Public Code360 profile endpoints (app_context=publicsection); falls back to cached/manual snapshot on failure.",
-      "error": null
+      "error": "This operation was aborted"
     },
     "hackerrank": {
       "id": "hackerrank",
@@ -1410,8 +1416,8 @@
       "profileUrl": "https://www.hackerrank.com/profile/sathiya19",
       "syncStatus": "synced",
       "dataSource": "api",
-      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "badges": [
           {
@@ -1445,13 +1451,13 @@
       "profileUrl": "https://atcoder.jp/users/Sathiya_19",
       "syncStatus": "synced",
       "dataSource": "unofficial-api",
-      "lastSuccessfulSync": "2026-12-28T04:29:19.230Z",
-      "lastAttempt": "2026-12-28T04:29:19.230Z",
+      "lastSuccessfulSync": "2026-12-29T05:43:26.898Z",
+      "lastAttempt": "2026-12-29T05:43:26.898Z",
       "stats": {
         "currentRating": null,
         "highestRating": null,
         "bestPerformance": null,
-        "currentRank": 78731,
+        "currentRank": 78752,
         "contestsParticipated": 0,
         "totalContests": 0,
         "problemsSolved": 81
@@ -1753,6 +1759,43 @@
     {
       "date": "2026-12-28",
       "timestamp": "2026-12-28T04:29:19.230Z",
+      "platformReportedSolved": 2234,
+      "totalContests": 116,
+      "highestContestRating": 1693,
+      "byPlatform": {
+        "leetcode": {
+          "problemsSolved": 283,
+          "rating": 1629
+        },
+        "codechef": {
+          "problemsSolved": 1186,
+          "rating": 1327
+        },
+        "codeforces": {
+          "problemsSolved": 113,
+          "rating": 1017
+        },
+        "geeksforgeeks": {
+          "problemsSolved": 340,
+          "rating": null
+        },
+        "code360": {
+          "problemsSolved": 203,
+          "rating": 1638
+        },
+        "hackerrank": {
+          "problemsSolved": 28,
+          "rating": null
+        },
+        "atcoder": {
+          "problemsSolved": 81,
+          "rating": null
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T05:43:26.898Z",
       "platformReportedSolved": 2234,
       "totalContests": 116,
       "highestContestRating": 1693,
